@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+backgroundColor = "#0B0B0A"
+secondaryBackgroundColor = "#1A1816"
+textColor = "#F2EFE9"
+primaryColor = "#9C6B3F"
+linkColor = "#D9C7A3"
+borderColor = "#3A342C"
+
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+linkUnderline = false
+
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap"
+baseFontSize = 15
